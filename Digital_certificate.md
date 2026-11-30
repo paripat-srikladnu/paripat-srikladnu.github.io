@@ -4,7 +4,7 @@
 - An electronic document that contains the name of an organization or individual, the business address, the digital-signature of the certificate authority issuing the certificate, the certificate holder’s public key, a serial number, and the expiration date. Used to bind individuals and entities to their public keys. Issued by a trusted third party referred to as a Certificate Authority (CA).
 
 ## คำนิยามตาม [NIST Glossary แหล่งอ้างอิง](https://csrc.nist.gov/glossary/term/digital_certificate)
-- A set of data that uniquely identifies a public key that has a corresponding private key and an owner that is authorized to use the key pair. The certificate contains the owner’s public key and possibly other information and is digitally-signed by a certification authority (i.e., a trusted party), thereby binding the public key to the owner.
+- A set of data that uniquely identifies a public key that has a corresponding private key and an owner that is authorized to use the key pair. The certificate contains the owner’s public key and possibly other information and is digitally signed by a certification authority (i.e., a trusted party), thereby binding the public key to the owner.
 
 # คำแปลด้วย AI
 
