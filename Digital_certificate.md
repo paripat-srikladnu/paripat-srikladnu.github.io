@@ -1,6 +1,5 @@
-# [**Paripat Srikladnu**](Profile.md)
 
-## Digital certificate 
+### Digital certificate 
 ### คำนิยามจาก [CISPP แหล่งอ้างอิง](https://www.isc2.org/certifications/cissp/cissp-student-glossary#d)
 - An electronic document that contains the name of an organization or individual, the business address, the digital signature of the certificate authority issuing the certificate, the certificate holder’s public key, a serial number, and the expiration date. Used to bind individuals and entities to their public keys. Issued by a trusted third party referred to as a Certificate Authority (CA).
 
