@@ -1,2 +1,0 @@
-# **Paripat Srikladnu**
-
